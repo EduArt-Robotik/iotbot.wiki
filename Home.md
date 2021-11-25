@@ -3,3 +3,4 @@ The IOTbot is a reference implementation to the IOT2050 robotic extension shield
 
 ## Robotic Extension Shield
 
+![Robotic Extension Shield](https://github.com/EduArt-Robotik/iotbot/blob/main/images/01_MotorShield_05.jpg)
